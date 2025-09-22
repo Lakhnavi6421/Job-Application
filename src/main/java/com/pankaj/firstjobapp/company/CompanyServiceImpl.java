@@ -20,7 +20,7 @@ public class CompanyServiceImpl implements CompanyService{
     }
 
     @Override
-    public boolean updateComany(Long id, Company updatedCompany) {
+    public boolean updateCompany(Long id, Company updatedCompany) {
         Optional<Company>  companyOptional = companyRepository.findById(id);
         if (companyOptional.isPresent()){
             Company company = companyOptional.get();

@@ -23,7 +23,7 @@ public class CompanyController {
 
     @PutMapping("/{id}")
     public ResponseEntity<String> updateCompany(@PathVariable Long id, @RequestBody Company updatedCompany){
-        boolean updated = companyService.updateComany(id, updatedCompany);
+        boolean updated = companyService.updateCompany(id, updatedCompany);
         if(updated){
             return new ResponseEntity<>("Company Updated Successfully", HttpStatus.OK);
         }
@@ -53,4 +53,5 @@ public class CompanyController {
         }
         return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
+
 }
